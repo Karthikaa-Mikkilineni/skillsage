@@ -1,0 +1,48 @@
+JANE SMITH
+jane.smith@email.com | (555) 987-6543 | LinkedIn: linkedin.com/in/janesmith
+
+EDUCATION
+Master of Science in Data Science
+Stanford University | Graduated May 2021
+Bachelor of Science in Statistics
+University of Washington | Graduated June 2019
+
+EXPERIENCE
+
+Data Scientist
+DataAnalytics Corp | Seattle, WA | July 2021 - Present
+- Built machine learning models for customer segmentation using scikit-learn
+- Performed exploratory data analysis on large datasets using Pandas and SQL
+- Created data visualizations using Tableau and Matplotlib
+- Deployed models to production using Docker and AWS
+- Mentored junior data analysts
+
+Data Analyst
+InsightCo | Seattle, WA | June 2019 - June 2021
+- Analyzed business metrics and created dashboards using SQL and Tableau
+- Performed statistical analysis and hypothesis testing
+- Automated reporting processes using Python scripts
+- Collaborated with product and engineering teams
+
+SKILLS
+Programming Languages: Python, R, SQL
+Data Science: Machine Learning, Statistical Analysis, Data Visualization
+Tools: Pandas, NumPy, Scikit-learn, TensorFlow, Tableau
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud: AWS, GCP
+Version Control: Git, GitHub
+
+PROJECTS
+Customer Churn Prediction
+- Built classification model using logistic regression and random forests
+- Achieved 85% accuracy on test set
+- Deployed model as REST API using Flask
+
+Sales Forecasting
+- Time series analysis using ARIMA and Prophet
+- Predicted quarterly sales with 90% accuracy
+- Created interactive dashboard for stakeholders
+
+CERTIFICATIONS
+- Google Cloud Professional Data Engineer
+- AWS Certified Machine Learning Specialist

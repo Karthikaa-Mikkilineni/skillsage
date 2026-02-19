@@ -1,0 +1,58 @@
+# SkillSage Configuration File
+
+# Application Settings
+app:
+  name: "SkillSage"
+  version: "0.1.0"
+  debug: true
+
+# Data Settings
+data:
+  data_dir: "data"
+  synthetic:
+    num_courses: 100
+    num_learners: 50
+
+# Model Settings
+models:
+  embedder:
+    model_name: "all-MiniLM-L6-v2"
+    cache_dir: "models"
+  
+  recommender:
+    cf_weight: 0.5
+    cb_weight: 0.5
+    top_k: 10
+  
+  path_optimizer:
+    max_duration: 52
+    algorithm: "dijkstra"
+
+# Neo4j Settings
+neo4j:
+  uri: "bolt://localhost:7687"
+  username: "neo4j"
+  password: "password"
+  enabled: false  # Set to true if Neo4j is available
+
+# API Settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+
+# Dashboard Settings
+dashboard:
+  host: "localhost"
+  port: 8501
+  theme: "light"
+
+# Evaluation Settings
+evaluation:
+  metrics:
+    - "ndcg"
+    - "mrr"
+    - "precision"
+    - "recall"
+    - "f1"
+  k_values: [5, 10, 20]
